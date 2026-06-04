@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img">
+    <rect width="800" height="1000" fill="#ece5d9"/>
+    <rect x="0" y="720" width="800" height="280" fill="#d6cab7" opacity="0.5"/>
+    <circle cx="400" cy="860" r="336" fill="#d6cab7"/>
+    <circle cx="400" cy="400" r="192" fill="#111111" opacity="0.82"/>
+    <rect x="0" y="0" width="800" height="1000" fill="none" stroke="#111111" stroke-width="2" opacity="0.08"/>
+    <text x="400" y="978" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" letter-spacing="2" fill="#111111" opacity="0.55">Priya Anand</text></svg>
